@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1962302660541079552",
+    "conversation_id": "2119346101690191888",
+    "created_at": "2026-11-08T12:13:59.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T13:13:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119403055548653627"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2007892555435028480",
+          "start": 0,
+          "username": "Utopia_2026"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119403055548653627",
+    "in_reply_to_user_id": "2007892555435028480",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119346101690191888",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Utopia_2026 喵喵喵"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1962302660541079552",
+        "conversation_id": "2119346101690191888",
+        "created_at": "2026-11-08T12:13:59.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T13:13:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119403055548653627"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2007892555435028480",
+              "start": 0,
+              "username": "Utopia_2026"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119403055548653627",
+        "in_reply_to_user_id": "2007892555435028480",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119346101690191888",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Utopia_2026 喵喵喵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2007892555435028480",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2119346101690191888",
+        "created_at": "2026-11-08T08:27:40.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T09:27:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119346101690191888"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119346101690191888",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 1875,
+          "like_count": 76,
+          "quote_count": 0,
+          "reply_count": 65,
+          "retweet_count": 54
+        },
+        "reply_settings": "everyone",
+        "text": "100fo抽奖 谢谢大家🥳\n一等：30×1\n二等：20×2\n三等：10×3\n参与方式：点赞+评论+转发\n开奖时间：11月11日\n本来想多抽几点的，但我比较穷（）\n请问一下这个抽奖是发给 grok ，让他帮忙抽就行了吗🤔求解答"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-31T23:53:17.000Z",
+        "description": "GAHT 17/04/2026🍥 | 18岁😭 | 180cm | 两个世界的公民🌠 | 如果我在这里，那么你在哪儿呢？                                     | 小白羽❤️小墨云 |",
+        "id": "1962302660541079552",
+        "is_identity_verified": false,
+        "location": "空中岛屿",
+        "most_recent_tweet_id": "2119403055548653627",
+        "name": "是轻羽呀🍥🌃",
+        "pinned_tweet_id": "2103379011326108151",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1962302660541079552/1791556238",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115901330531504129/uYOq8uhu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3603,
+          "following_count": 1613,
+          "like_count": 17635,
+          "listed_count": 2,
+          "media_count": 1659,
+          "tweet_count": 5582
+        },
+        "url": "",
+        "username": "yuerQwQ",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-04T19:11:36.000Z",
+        "description": "无业游民一枚｜民社｜🏳️‍🌈｜双相｜互 fo｜社交能力极差致歉｜爱大家❤️\n爱好：追番|偏日常,恋爱\n              音乐|日语流行,ACG",
+        "id": "2007892555435028480",
+        "is_identity_verified": false,
+        "location": "乌托邦",
+        "most_recent_tweet_id": "2119401772217401733",
+        "name": "赵筑紫🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2007892555435028480/1793943406",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090844741244219392/cyDCWA5O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 163,
+          "following_count": 187,
+          "like_count": 9221,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 198
+        },
+        "url": "",
+        "username": "Utopia_2026",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

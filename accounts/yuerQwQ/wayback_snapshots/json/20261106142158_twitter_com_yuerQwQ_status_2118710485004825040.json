@@ -1,0 +1,366 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1962302660541079552",
+    "conversation_id": "2118704106789646831",
+    "created_at": "2026-11-06T14:21:58.000Z",
+    "display_text_range": [
+      37,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T15:21:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118710485004825040"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1942136939735560192",
+          "start": 0,
+          "username": "subdrone0_o"
+        },
+        {
+          "end": 25,
+          "id": "1594317645959942144",
+          "start": 13,
+          "username": "xiaoguo2008"
+        },
+        {
+          "end": 36,
+          "id": "1868701291830206464",
+          "start": 26,
+          "username": "A_Asystem"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118710485004825040",
+    "in_reply_to_user_id": "1942136939735560192",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118704106789646831",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@subdrone0_o @xiaoguo2008 @A_Asystem 啥"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 489,
+        "media_key": "3_2118702219445039104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWckcXbacAA2HS5.jpg",
+        "width": 795
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1962302660541079552",
+        "conversation_id": "2118704106789646831",
+        "created_at": "2026-11-06T14:21:58.000Z",
+        "display_text_range": [
+          37,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T15:21:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118710485004825040"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1942136939735560192",
+              "start": 0,
+              "username": "subdrone0_o"
+            },
+            {
+              "end": 25,
+              "id": "1594317645959942144",
+              "start": 13,
+              "username": "xiaoguo2008"
+            },
+            {
+              "end": 36,
+              "id": "1868701291830206464",
+              "start": 26,
+              "username": "A_Asystem"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118710485004825040",
+        "in_reply_to_user_id": "1942136939735560192",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118704106789646831",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@subdrone0_o @xiaoguo2008 @A_Asystem 啥"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118702219445039104"
+          ]
+        },
+        "author_id": "1942136939735560192",
+        "conversation_id": "2118704106789646831",
+        "created_at": "2026-11-06T13:56:37.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T14:56:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118704106789646831"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 22,
+              "id": "1962302660541079552",
+              "start": 14,
+              "username": "yuerQwQ"
+            },
+            {
+              "end": 35,
+              "id": "1594317645959942144",
+              "start": 23,
+              "username": "xiaoguo2008"
+            },
+            {
+              "end": 46,
+              "id": "1868701291830206464",
+              "start": 36,
+              "username": "A_Asystem"
+            }
+          ],
+          "urls": [
+            {
+              "description": "一个用于存放文章的个人博客。",
+              "display_url": "subdrone.github.io",
+              "end": 103,
+              "expanded_url": "https://subdrone.github.io",
+              "start": 80,
+              "status": 200,
+              "title": "我的博客",
+              "unwound_url": "https://subdrone.github.io",
+              "url": "https://t.co/aCUQKcpiKl"
+            },
+            {
+              "display_url": "pic.x.com/LbTcRrUwYb",
+              "end": 150,
+              "expanded_url": "https://x.com/subdrone0_o/status/2118704106789646831/photo/1",
+              "media_key": "3_2118702219445039104",
+              "start": 127,
+              "url": "https://t.co/LbTcRrUwYb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118704106789646831",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118702219445039104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 55,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "狗血故事的一小部分\n相关人员@yuerQwQ @xiaoguo2008 @A_Asystem \n十万字量级图文将在几天之后发布\n内附丰富聊天记录内容\n将会发布在https://t.co/aCUQKcpiKl\nP.S.点赞加转发参与抽奖\n一等奖是一盒泰补 https://t.co/LbTcRrUwYb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-31T23:53:17.000Z",
+        "description": "GAHT 17/04/2026 | 18岁 | 180cm | 坎通-江门 | 两个世界的公民 | 如果我在这里，那么你在哪儿呢？| 小白羽❤️小墨云 |",
+        "id": "1962302660541079552",
+        "is_identity_verified": false,
+        "location": "空中岛屿",
+        "most_recent_tweet_id": "2118710485004825040",
+        "name": "是轻羽呀🍥",
+        "pinned_tweet_id": "2103379011326108151",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1962302660541079552/1791556238",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115901330531504129/uYOq8uhu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3607,
+          "following_count": 1613,
+          "like_count": 17623,
+          "listed_count": 2,
+          "media_count": 1659,
+          "tweet_count": 5577
+        },
+        "url": "",
+        "username": "yuerQwQ",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-07T08:21:59.000Z",
+        "description": "MtX(f向) |  2008 —2027 | 取向与性别无关 | 倾向于单边关系 | 跨物种企鹅(持有南极洲护照) |  INFP |  ADHD  | BPD(? | 智力低下 | 普通话/胶辽官话(母语)/英语(菜)/日语(更菜)/德语(菜上开花) | |180cm/ 8xkg |",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "subdrone.github.io",
+                "end": 23,
+                "expanded_url": "https://subdrone.github.io/",
+                "start": 0,
+                "url": "https://t.co/BBdPSQ2tz1"
+              }
+            ]
+          }
+        },
+        "id": "1942136939735560192",
+        "is_identity_verified": false,
+        "location": "Antarctica",
+        "most_recent_tweet_id": "2118704106789646831",
+        "name": "无人机潜水🏳️‍⚧️subdrone🍥",
+        "pinned_tweet_id": "2118704106789646831",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942136939735560192/1786375054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099954669720424448/OfzR1NvL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 527,
+          "following_count": 450,
+          "like_count": 922,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 1021
+        },
+        "url": "https://t.co/BBdPSQ2tz1",
+        "username": "subdrone0_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-20T13:12:11.000Z",
+        "description": "EQUALITY",
+        "id": "1594317645959942144",
+        "is_identity_verified": false,
+        "location": "里森堡 卢伦贝格",
+        "most_recent_tweet_id": "1880145871918231838",
+        "name": "Xiaoguo",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103097277611233280/mvFtQgsD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 10,
+          "like_count": 372,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 3
+        },
+        "url": "",
+        "username": "xiaoguo2008",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-16T16:54:52.000Z",
+        "description": "这里还是一只喜欢打牌的含糖🍥小熊🧸\n主要发推记录日常或当做树洞/\n危机干预志愿者 恩师@calsys456/\n喜欢各类ccg，tcg卡牌\n炉石 影之诗 ptcg(美版环境) lor 万智牌(untap上玩edh) \n及一些小众卡牌游戏均有涉猎\n(不会三国杀和游戏王qwq)/\n卡牌游戏及steam加好友或互fo请私信哦",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 43,
+                "username": "calsys456"
+              }
+            ]
+          }
+        },
+        "id": "1868701291830206464",
+        "is_identity_verified": false,
+        "location": "1m",
+        "most_recent_tweet_id": "2118282635663249540",
+        "name": "Aurora&Andromeda🧸🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2054557711656964530",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1868701291830206464/1734368496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1868702280343801856/VCqgJsef_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 889,
+          "following_count": 671,
+          "like_count": 12149,
+          "listed_count": 7,
+          "media_count": 136,
+          "tweet_count": 6820
+        },
+        "url": "",
+        "username": "A_Asystem",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2124150864227299328"
+      ],
+      "media_source_tweet_id": [
+        "2124151377995944314"
+      ]
+    },
+    "author_id": "1962302660541079552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2124503419067253232",
+    "created_at": "2026-11-22T14:01:01.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T15:01:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124503419067253232"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2113311028729761795",
+          "start": 3,
+          "username": "scrcwt"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4JJ6aEicse",
+          "end": 47,
+          "expanded_url": "https://x.com/scrcwt/status/2124151377995944314/video/1",
+          "media_key": "13_2124150864227299328",
+          "start": 24,
+          "url": "https://t.co/4JJ6aEicse"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124503419067253232",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2124150864227299328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124151377995944314",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @scrcwt: 杂鱼小白羽的战败CG😋 https://t.co/4JJ6aEicse"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 104095,
+        "height": 1584,
+        "media_key": "13_2124150864227299328",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124150864227299328/img/dKu0iY4jbs1bDwf2.jpg",
+        "public_metrics": {
+          "view_count": 30
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124150864227299328/vid/avc1/320x704/O-TCJqswbNgQxFac.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124150864227299328/vid/avc1/480x1056/SCbpyfF04Sl_yzXf.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124150864227299328/vid/avc1/720x1584/iBvbziHeZT7lWNnb.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124150864227299328/pl/jocMQ3yR6EHb1PuY.m3u8?tag=14"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124150864227299328"
+          ],
+          "media_source_tweet_id": [
+            "2124151377995944314"
+          ]
+        },
+        "author_id": "1962302660541079552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124503419067253232",
+        "created_at": "2026-11-22T14:01:01.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:01:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124503419067253232"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2113311028729761795",
+              "start": 3,
+              "username": "scrcwt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4JJ6aEicse",
+              "end": 47,
+              "expanded_url": "https://x.com/scrcwt/status/2124151377995944314/video/1",
+              "media_key": "13_2124150864227299328",
+              "start": 24,
+              "url": "https://t.co/4JJ6aEicse"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124503419067253232",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2124150864227299328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124151377995944314",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @scrcwt: 杂鱼小白羽的战败CG😋 https://t.co/4JJ6aEicse"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124150864227299328"
+          ]
+        },
+        "author_id": "2113311028729761795",
+        "conversation_id": "2124151377995944314",
+        "created_at": "2026-11-21T14:42:07.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T15:42:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124151377995944314"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4JJ6aEicse",
+              "end": 35,
+              "expanded_url": "https://x.com/scrcwt/status/2124151377995944314/video/1",
+              "media_key": "13_2124150864227299328",
+              "start": 12,
+              "url": "https://t.co/4JJ6aEicse"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124151377995944314",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2124150864227299328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 116,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "杂鱼小白羽的战败CG😋 https://t.co/4JJ6aEicse"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-31T23:53:17.000Z",
+        "description": "GAHT 17/04/2026🍥 | 18岁😭 | 180cm | 两个世界的公民🌠 | 如果我在这里，那么你在哪儿呢？                                     | 小白羽❤️小墨云 |",
+        "id": "1962302660541079552",
+        "is_identity_verified": false,
+        "location": "空中岛屿",
+        "most_recent_tweet_id": "2124503419067253232",
+        "name": "是轻羽呀🍥🏳️‍⚧️🌃",
+        "pinned_tweet_id": "2103379011326108151",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1962302660541079552/1791556238",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115901330531504129/uYOq8uhu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3589,
+          "following_count": 1633,
+          "like_count": 17645,
+          "listed_count": 2,
+          "media_count": 1659,
+          "tweet_count": 5596
+        },
+        "url": "",
+        "username": "yuerQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-22T16:47:30.000Z",
+        "description": "调戏可爱小南梁好好玩嘻嘻",
+        "id": "2113311028729761795",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124151377995944314",
+        "name": "小茶",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113311028729761795/1792980509",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113311445618413571/cSTQRUrL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 4,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 29
+        },
+        "url": "",
+        "username": "scrcwt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1962302660541079552",
+    "conversation_id": "2118950874999304540",
+    "created_at": "2026-11-08T00:35:37.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T01:35:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119227303259754880"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1867963787980177408",
+          "start": 0,
+          "username": "Persisting97748"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119227303259754880",
+    "in_reply_to_user_id": "1867963787980177408",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118950874999304540",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Persisting97748 喵喵喵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2118950860143349760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWgGlKNaUAA39vt.jpg",
+        "width": 2376
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1962302660541079552",
+        "conversation_id": "2118950874999304540",
+        "created_at": "2026-11-08T00:35:37.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T01:35:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119227303259754880"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1867963787980177408",
+              "start": 0,
+              "username": "Persisting97748"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119227303259754880",
+        "in_reply_to_user_id": "1867963787980177408",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118950874999304540",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Persisting97748 喵喵喵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118950860143349760"
+          ]
+        },
+        "author_id": "1867963787980177408",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118950874999304540",
+        "created_at": "2026-11-07T06:17:11.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T07:17:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118950874999304540"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ApPZjuLRif",
+              "end": 103,
+              "expanded_url": "https://x.com/Persisting97748/status/2118950874999304540/photo/1",
+              "media_key": "3_2118950860143349760",
+              "start": 80,
+              "url": "https://t.co/ApPZjuLRif"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118950874999304540",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118950860143349760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 4788,
+          "like_count": 139,
+          "quote_count": 0,
+          "reply_count": 109,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "为了祝贺我抽到塔子姐，我直接设置一个抽奖\n一等奖1个，一盒国补，可折30r\n二等奖2个，15r\n三等奖3个，10r\n关注我外加在此评论区内评论即可，下周日开奖 https://t.co/ApPZjuLRif"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-31T23:53:17.000Z",
+        "description": "GAHT 17/04/2026🍥 | 18岁😭 | 180cm | 两个世界的公民🌠 | 如果我在这里，那么你在哪儿呢？                                     | 小白羽❤️小墨云 |",
+        "id": "1962302660541079552",
+        "is_identity_verified": false,
+        "location": "空中岛屿",
+        "most_recent_tweet_id": "2119227303259754880",
+        "name": "是轻羽呀🍥🌃",
+        "pinned_tweet_id": "2103379011326108151",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1962302660541079552/1791556238",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115901330531504129/uYOq8uhu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3606,
+          "following_count": 1614,
+          "like_count": 17630,
+          "listed_count": 2,
+          "media_count": 1659,
+          "tweet_count": 5580
+        },
+        "url": "",
+        "username": "yuerQwQ",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-14T16:04:16.000Z",
+        "description": "出厂日期保密   hrt：2025/7/15（不确定，应该要更早）\n不🔪手（？）不od（？）   心理目前算是（？？？？？）\n可以贴贴（贴贴好耶）\n喜欢玩瓦/农/舟，偶尔玩三角洲   喜欢听术\n同类关注大概率会回关的，看到就回=w=\n最好的妹妹@_woshiemmm_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 134,
+                "start": 122,
+                "username": "_woshiemmm_"
+              }
+            ]
+          }
+        },
+        "id": "1867963787980177408",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119108229586456649",
+        "name": "浅海天际🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2119108229586456649",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1867963787980177408/1740927252",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112157148579078144/PW4ghVJw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 593,
+          "following_count": 528,
+          "like_count": 9450,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 569
+        },
+        "url": "",
+        "username": "Persisting97748",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

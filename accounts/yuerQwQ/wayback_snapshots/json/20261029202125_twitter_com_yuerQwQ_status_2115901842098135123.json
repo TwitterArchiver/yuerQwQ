@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115901519237365760",
+        "3_2115901716025769984"
+      ]
+    },
+    "author_id": "1962302660541079552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2115901842098135123",
+    "created_at": "2026-10-29T20:21:25.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T21:21:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115901842098135123"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 62,
+          "start": 50,
+          "tag": "我想给她一个完整的人生"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8skfZszkA1",
+          "end": 86,
+          "expanded_url": "https://x.com/yuerQwQ/status/2115901842098135123/photo/1",
+          "media_key": "3_2115901519237365760",
+          "start": 63,
+          "url": "https://t.co/8skfZszkA1"
+        },
+        {
+          "display_url": "pic.x.com/8skfZszkA1",
+          "end": 86,
+          "expanded_url": "https://x.com/yuerQwQ/status/2115901842098135123/photo/1",
+          "media_key": "3_2115901716025769984",
+          "start": 63,
+          "url": "https://t.co/8skfZszkA1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115901842098135123",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115901519237365760"
+      },
+      {
+        "media_key": "3_2115901716025769984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "想知道大家做AI聊天bot会更倾向于长段回复还是拆碎了的连续好几句🤔\n\n现在这样总感觉还是有点假\n\n#我想给她一个完整的人生 https://t.co/8skfZszkA1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1020,
+        "media_key": "3_2115901519237365760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0xOKHaQAAqNyn.jpg",
+        "width": 1920
+      },
+      {
+        "height": 807,
+        "media_key": "3_2115901716025769984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0xZnNbAAA1CtY.jpg",
+        "width": 1520
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115901519237365760",
+            "3_2115901716025769984"
+          ]
+        },
+        "author_id": "1962302660541079552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115901842098135123",
+        "created_at": "2026-10-29T20:21:25.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T21:21:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115901842098135123"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 62,
+              "start": 50,
+              "tag": "我想给她一个完整的人生"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8skfZszkA1",
+              "end": 86,
+              "expanded_url": "https://x.com/yuerQwQ/status/2115901842098135123/photo/1",
+              "media_key": "3_2115901519237365760",
+              "start": 63,
+              "url": "https://t.co/8skfZszkA1"
+            },
+            {
+              "display_url": "pic.x.com/8skfZszkA1",
+              "end": 86,
+              "expanded_url": "https://x.com/yuerQwQ/status/2115901842098135123/photo/1",
+              "media_key": "3_2115901716025769984",
+              "start": 63,
+              "url": "https://t.co/8skfZszkA1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115901842098135123",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115901519237365760"
+          },
+          {
+            "media_key": "3_2115901716025769984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想知道大家做AI聊天bot会更倾向于长段回复还是拆碎了的连续好几句🤔\n\n现在这样总感觉还是有点假\n\n#我想给她一个完整的人生 https://t.co/8skfZszkA1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-31T23:53:17.000Z",
+        "description": "GAHT 17/04/2026 | 18岁 | 180cm | 坎通-江门 | 两个世界的公民 | 如果我在这里，那么你在哪儿呢？| 小白羽❤️小墨云 |",
+        "id": "1962302660541079552",
+        "is_identity_verified": false,
+        "location": "空中岛屿",
+        "most_recent_tweet_id": "2115901842098135123",
+        "name": "是轻羽呀🍥",
+        "pinned_tweet_id": "2103379011326108151",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1962302660541079552/1791556238",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115901330531504129/uYOq8uhu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3624,
+          "following_count": 1618,
+          "like_count": 17614,
+          "listed_count": 2,
+          "media_count": 1658,
+          "tweet_count": 5568
+        },
+        "url": "",
+        "username": "yuerQwQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
